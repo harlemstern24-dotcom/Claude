@@ -1,0 +1,12 @@
+{
+  "name": "awardspan",
+  "version": "0.1.0",
+  "description": "Project annual college funding gaps with explicit scholarship renewal scenarios.",
+  "type": "module",
+  "exports": "./index.js",
+  "bin": {"awardspan":"./cli.js"},
+  "engines": {"node": ">=20"},
+  "scripts": {"test": "node --test", "demo":"node cli.js example.json"},
+  "license":"MIT",
+  "files":["index.js","cli.js","example.json"]
+}
