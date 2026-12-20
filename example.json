@@ -1,0 +1,7 @@
+{
+  "start": 2026, "years": 4, "cost": 4000000, "growthBps": 300,
+  "awards": [
+    {"name":"Campus grant","amount":1500000,"from":2026,"confirmedThrough":2029},
+    {"name":"Community scholarship","amount":250000,"from":2026,"confirmedThrough":2026,"possibleThrough":2029}
+  ]
+}
